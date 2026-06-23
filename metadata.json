@@ -1,0 +1,6 @@
+{
+  "name": "Romantic Birthday Surprise",
+  "description": "An interactive, sweet romantic birthday surprise website for your girlfriend, featuring 9 cute animated puppy cards, romantic bells music, custom polaroid snapshots, and an interactive digital gift box.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

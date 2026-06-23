@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Fredoka:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Fredoka", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Caveat", cursive, serif;
+  
+  --animate-spin-slow: spin 12s linear infinite;
+}
+
+/* Custom background pattern and custom styling updates */
+body {
+  background-color: #fffafb;
+  background-image: radial-gradient(#fecdd3 0.6px, transparent 0.6px), radial-gradient(#fecdd3 0.6px, #fffafb 0.6px);
+  background-size: 24px 24px;
+  background-position: 0 0, 12px 12px;
+}
+
